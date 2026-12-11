@@ -1,7 +1,7 @@
 # Google AI Ultra Lab — Current State & Ledger
 
-**最后更新**：2026-11-22 18:35 SGT (MacBook Pro)  
-**项目状态**：`HOLLYWOOD_CINEMA_SOP_V5_0_LIVE / AI_EXPLAINER_DUAL_TRACK_V5_2_SOLIDIFIED / FLOW_CHANNEL_A_24810_PERSISTED / GCP_CREDIT_LEDGER_ACTIVE`  
+**最后更新**：2026-12-11 14:00 SGT (MacBook Pro)  
+**项目状态**：`DUAL_PRO_TRANSITION_ACTIVE / TURKEY_ULTRA_CANCELLED_20261203 / GCP_FREE_TRIAL_ACTIVE_TO_20270207 / 3_LINE_VPN_LIVE`  
 **负责席位**：Antigravity Desktop (MacBook)  
 **核心操作总纲**：[**skills/google-ai-ultra/SKILL.md**](./skills/google-ai-ultra/SKILL.md) (v5.2) | [**skills/google-ai-ultra/references/ai_explainer_sop.md**](./skills/google-ai-ultra/references/ai_explainer_sop.md) | [**docs/GCP_CREDIT_LEDGER.md**](./docs/GCP_CREDIT_LEDGER.md)
 
@@ -18,17 +18,35 @@
 
 ---
 
-## 1. 订阅与五大独立成本池清单（2026-11-13 核实口径）
+## 1. 订阅现状与独立成本池清单（2026-12-11 SGT 核实口径）
 
-| 权益项目 | 官方标称/2026-11-13 规则 | 当前实测状态 | 生产定位与验证凭据 |
+### 1.1 当前 Google AI 订阅矩阵（2026-12-03 土区 Ultra 清退后双 Pro 过渡架构）
+
+| 账号 | 区域 / 渠道 | 套餐与实付成本 | 当前状态与有效期 | 关键操作与防呆门禁 |
+| :--- | :--- | :--- | :--- | :--- |
+| **`wowsengkang@gmail.com`** (**主力 Pro #1**) | 土区 Apple App Store (`Google One` 内购) | **Google AI Pro (5 TB)**<br>`₺219.99/月 × 3 个月`（约 `S$5.57 / ¥28.73 / US$4.30`） | **`ACTIVE` (`2026-12-11` 开通)**<br>实测 AGY Desktop & `agy usage` 全通（`99%` 周 / `98%` 5h） | 使用原土区退回余额支付，目前余额 **`₺325.32`**（够自动续第 2 个月 `2027-01-10`）；设闹钟 **`2027-03-08`** 退订，防 `2027-03-10` 恢复 `₺869.99/月` |
+| **`tigerofkey@gmail.com`**（过渡号） | 新加坡 Google Play | **Google AI Pro (5 TB)**<br>学生优惠 `SGD 7.28/月` | **`CANCELLED`（已于 `12-11` 取消续费）**<br>权益有效至 **`2026-12-19`** | 避免 `12-19` 按新加坡正价 `SGD 28.99/月` 自动续费 |
+| **`maxli1985939495@gmail.com`**（待激活 Pro #2） | 美区 Web Google Play (`one.google.com/ai-student`) | **Google AI Pro (5 TB) + YouTube Premium**<br>`US$8.99 + $0.72 tax = US$9.71/月`（约 `S$12.45/月`，最长 4 年） | **`QUEUED`（计划 `12-19` 后激活）**<br>SheerID 状态在架、可直拉结账；含 `$10/月` GDP 赠金 | 与 `wowsengkang` 组成**双 Pro 轮转**（合计约 `S$18/月`）；若启用 `My Billing Account 2`（`01F2BB-EDEA1F-BBC18C`，`Paid account`），须先设 `$9` 预算告警防超支 |
+| **`maxnever@gmail.com`**（原 Ultra 20x 主号 / GCP 赠金池） | 原土区 Apple ID (`₺2,949.99/月`) | **Google AI Ultra 20x (30 TB)**（已退订） | **`CANCELLED` (`2026-12-03` 全网清退)**<br>Apple 退回 `₺395.30`；Drive `6.8/15 GB` 安全；Flow/Colab G4 暂停 | `antigravity.google/docs/faq` 将 Türkiye 列为 Ultra/部分计划受限区，且低价旧 SKU (`g1.30tb` / `g1.20tb`) 已下架停发；**保持不动，专职托管 GCP 赠金与 3 线 VPN** |
+
+> **2026-12-11 市场调研结论（归档留存）：** 土区 `₺2,949.99`（20x）/`₺1,989.99`（5x）重订通道（`@zhuzouma`、`Dgkncn/g1-acq-plus`）及 `$2.89–$2.98` Android 脚本均已于 12 月初封堵或大面积清退，仅极少数未断订的存量 5x 老号仍可按旧价续费；Google 于 `2026-12-09` 新增 Ultra（5x/20x）直连 7 款第三方 Coding Agent（`Hermes`/`OpenClaw`/`OpenCode` 等）独立月度额度试点至 `2027-01-09`，但因本机 `Hermes v0.23.1` 与 `OpenClaw 2026.11.3` 已稳定走 `cpa-codex-plus` + `$40/月 openai-official`，无需为 30 天试点额外高价重开 Ultra。
+
+### 1.2 独立成本池与算力状态（2026-12-11 口径）
+
+| 权益项目 | 历史基线 / 规则 | 当前实测状态 | 生产定位与边界 |
 | :--- | :--- | :--- | :--- |
-| **会员级别** | Google AI Ultra 20x (30 TB) | **已确认 (`ULTRA`)** | Google One & `flow.google.com` 右上角显示 `ULTRA` |
-| **1. AGY / Gemini 4 Argon** | Ultra 20x 档位 | **已就绪（余量充裕）** | 常驻总导演、连续性编剧、`image-generator` 角色三视图锁脸、多模态全片 `.mp4` 视听冷读 QA |
-| **2. Flow Video (`Credits`) — 通道 A 主力** | 25,000 credits/月（按账单月刷新不结转） | **已登录持久化 (`25,050 credits`)** | 内置浏览器已完成 `flow.google.com` 持久化登录（`2026-12-07 16:21` 重置）；含最新 **`Omni 1.2 Flash`**、`Veo 3.1 Quality/Fast` 及 `0 credits` 的 `Veo 3.1 Lite [Lower Priority]`；**唯一默认电影级视频主力（`$0` 赠金消耗）** |
-| **3. Flow Music (`Credits`)** | 30,000 credits/月（含商业授权） | **已就绪 (`30,000 credits`)** | Member 明确包含商业使用权，独立于视频积分池，用于主题曲与情绪铺底 BGM |
-| **4. GDP Cloud & Free Trial — 通道 B 受控** | Free Trial `SGD 384.83` + GDP `SGD 128.28/月` | **账本托管中（余约 `SGD 487.72` / `95.05%`）** | 由 [**`docs/GCP_CREDIT_LEDGER.md`**](./docs/GCP_CREDIT_LEDGER.md) 逐笔精确记账；视频 API 默认上锁，日常仅用于 `lyria-002` 交响配乐（`~$0.12/集`）与双机 VPN（`~SGD 9.75/月`） |
-| **5. Colab GPU 算力 (`CU`)** | 标准发放 2,000 CU/月（含历史结余） | **已确认 (`2,477.54 CU`)** | `ultra_meter.py usage` 实测余额 `2,477.54 CU`，**活跃实例 `0` (`0.00 CU/h`)**；专用于量化张量寻优与批量计算（严禁再用于低清无脸假人视频拼凑） |
-| **本地 M3 Pro 算力** | Apple Silicon M3 Pro 36GB | **已部署运行** | 本地零成本执行 `2.35:1` 变形宽银幕暗夜 LUT 调色、FFmpeg 交响混音与 `<90 MB` `+faststart` 母带压制 |
+| **1. AGY / Gemini 4** | Ultra 20x (已退) -> 双 Pro 轮转 | **已就绪 (`wowsengkang` Pro 激活中)** | `Neon` / `Carbon` / `Hydrogen` / `Orchestrator` / `Claude Opus 5.5` / `Sonnet 5.5` 全通；`12-19` 前双号为 `wowsengkang + tigerofkey`，`12-19` 后切 `wowsengkang + maxli` |
+| **2. Flow Video / Music** | Pro 含 `1,000` Flow credits/月（Ultra `25,000` 已暂停） | **Pro 档可用（轻度按需）** | 高消耗大片/3D 漫剧批产暂停；日常短视频/动效走本地 `Remotion` + `FFmpeg` (`$0`) |
+| **3. GDP Cloud & Free Trial (`maxnever`)** | Free Trial `SGD 384.83` + GDP `SGD 128.28` | **`Available`（`12-03` 核验余 `SGD 476.87`）** | 由 [**`docs/GCP_CREDIT_LEDGER.md`**](./docs/GCP_CREDIT_LEDGER.md) 记账；`Welcome Trial` 有效期至 **`2027-02-07`**（Free Trial 未开 Paid 0 超支风险），继续支撑 3 线 VPN 与 `lyria-002` |
+| **4. Colab GPU 算力 (`CU`)** | Ultra `2,000 CU/月` 已暂停 -> Pro `200 CU/月` | **活跃实例 `0` (`0.00 CU/h`)** | 非必要不跑重型云端 GPU；量化/媒体按需再评估增购 CU 或 Ultra 5x (`SGD 139.99/月`) |
+| **本地 M3 Pro 算力** | Apple Silicon M3 Pro 36GB | **已部署运行** | 本地零成本执行 `2.35:1` 暗夜 LUT 调色、FFmpeg 混音、`WhisperX` 与母带压制 |
+
+<details>
+<summary>历史记录：2026-11-13 ~ 2026-12-02 Ultra 20x 实测五大成本池基线（已归档）</summary>
+
+- Ultra 20x (30 TB) 曾实测持有 `Flow Video 25,050 credits`、`Flow Music 30,000 credits`、`Colab 2,477.54 CU` 及 `$100/月` GDP 赠金，已于 `2026-12-03` 随土区 Ultra 清退终止；期间保留之《伊利丹 Ep01》《楚氏春秋 Ep01–03》《AI Explainer Ep01–02》成片与管线代码全部完好。
+
+</details>
 
 ---
 

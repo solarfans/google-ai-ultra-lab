@@ -21,14 +21,14 @@
 
 ---
 
-## 二、 订阅基线与已上线资产（2026-11-09）
+## 二、 订阅基线与已上线资产（2026-12-11 更新）
 
 | 权益/基建项目 | 规格与配额 | 当前状态与实测验证 |
 | :--- | :--- | :--- |
-| **Google AI Ultra 30 TB** | 30 TB 云盘 + YouTube Premium | ✅ 已激活（12 月 7 日续费周期） |
-| **Colab G4 96GB GPU** | 2,500 CU/月（NVIDIA RTX PRO 6000 Blackwell 96GB） | ✅ 当前余额 **2,497.44 CU**，活跃实例 `0`（0.00 CU/h 零泄漏） |
-| **Google Flow (Veo/Omni)** | 25,000 积分/月 | ✅ 就绪（0 Colab CU 辅助通道，专供宏大战争/灾难空镜与转场） |
-| **全球 4 线 VPN 矩阵** | Ultra ($100/月) + Pro ($10/月) Cloud Credits + 腾讯云 | ✅ 已全线投产（🇺🇸美西专线 `8443` + 🇹🇼台湾直连 `2053` + 🇺🇸Pro美西独享 + 🇸🇬新加坡 1TB，含 250GB/35GB 流量熔断锁），详见 [`docs/gcp_dual_node_vpn.md`](./docs/gcp_dual_node_vpn.md) |
+| **Google AI 双 Pro 过渡矩阵** | 主号 `wowsengkang` (`₺219.99/月 × 3m`, 5 TB) + `tigerofkey` (至 `12-19` 已退订) ➡️ `12-19` 后接 `maxli` (`$9.71/月` Pro + YT + `$10/月` GDP) | ✅ `wowsengkang` 已开通并实测 AGY 全模型可用（`99%` 周 / `98%` 5h）；原 `maxnever` 土区 Ultra (`₺2,949.99`) 已于 `12-03` 清退 |
+| **GCP Cloud Credits (`maxnever`)** | Free Trial (`-> 2027-02-07`) + GDP Monthly | ✅ 仍余 **`SGD 476.87`** (`12-03` 核验)，Free Trial 保护态 `0` 扣卡风险 |
+| **Colab & Google Flow** | Pro 档含 `1,000` Flow + `200 CU`/号/月（Ultra `2,500 CU / 25k Flow` 已随 `12-03` 退订暂停） | ⏸️ 重型 GPU/大片批产暂停；活跃实例 `0`（`0.00 CU/h` 零泄漏） |
+| **全球 3 线高可用 VPN 矩阵** | 🇺🇸 GCP 美西专线 (`8443`, `250GB`) + 🇹🇼 GCP 台湾直连 (`2053`, `250GB`) + 🇸🇬 腾讯云 `VPN_ZZ` (`443`, `1TB`) | ✅ 全线投产（`node-us-pro-01` 已于 `11-25` 零费用退役），详见 [`docs/gcp_dual_node_vpn.md`](./docs/gcp_dual_node_vpn.md) |
 | **本地无审查 LLM 节点** | MacBook M3 Pro (`9B Heretic Uncensored`) | ✅ 43.9 tok/s 本地零成本常驻，详见 [`docs/local_uncensored_llm_node.md`](./docs/local_uncensored_llm_node.md) |
 
 ---
